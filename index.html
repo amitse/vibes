@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibes by Amit</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #a78bfa;
+      --accent-dim: #7c3aed22;
+      --font: 'Georgia', 'Times New Roman', serif;
+      --mono: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 80px 24px 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: normal;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    header h1 span {
+      color: var(--accent);
+    }
+
+    header p.subtitle {
+      margin-top: 12px;
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    nav {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 24px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    section { margin-bottom: 56px; }
+
+    section h2 {
+      font-size: 0.75rem;
+      font-family: var(--mono);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .coming-soon {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+
+    .coming-soon .icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .coming-soon p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .coming-soon p strong {
+      color: var(--text);
+      font-weight: normal;
+    }
+
+    .post-list { list-style: none; }
+
+    .post-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .post-item:last-child { border-bottom: none; }
+
+    .post-item a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+
+    .post-item a:hover { color: var(--accent); }
+
+    .post-meta {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .about-text {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .about-text a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .about-text a:hover { text-decoration: underline; }
+
+    footer {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vibes <span>by Amit</span></h1>
+    <p class="subtitle">ideas, anecdotes, and data</p>
+  </header>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="#newsletter">Newsletter</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main>
+
+    <section id="newsletter">
+      <h2>Newsletter Issues</h2>
+      <div class="coming-soon">
+        <span class="icon">✦</span>
+        <p><strong>First issue coming soon.</strong></p>
+        <p>Ideas, anecdotes, and interesting data — arriving in your inbox before you know it.</p>
+      </div>
+    </section>
+
+    <section id="writing">
+      <h2>Writing</h2>
+      <div class="coming-soon">
+        <span class="icon">◎</span>
+        <p><strong>Nothing here yet.</strong></p>
+        <p>Essays and long-form pieces will live here.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-text">
+        <p>Hi, I'm Amit. This is where I write about things that interest me — technology, data, startups, and the occasional detour into whatever I happen to be thinking about.</p>
+        <br />
+        <p>Find me on <a href="https://github.com/amitse" target="_blank">GitHub</a> or <a href="https://twitter.com/amitse" target="_blank">Twitter</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Vibes by Amit</span>
+    <span>© 2025</span>
+  </footer>
+
+</body>
+</html>
